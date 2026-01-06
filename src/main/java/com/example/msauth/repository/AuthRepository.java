@@ -8,5 +8,6 @@ import org.springframework.stereotype.Repository;
 public interface AuthRepository extends JpaRepository<AuthEntity, Long> {
     AuthEntity findByUsername(String username);
 
+
     //commit
 }
